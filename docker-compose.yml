@@ -1,0 +1,23 @@
+name: university-mongodb-report
+
+services:
+  mongodb:
+    image: mongo:8.0.12
+    container_name: university-report-mongodb
+    restart: unless-stopped
+    ports:
+      # Только локальный компьютер: MongoDB не публикуется во внешнюю сеть.
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - university_report_mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  university_report_mongodb_data:

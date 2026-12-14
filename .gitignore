@@ -1,0 +1,56 @@
+# Python: байт-код, кэши и артефакты сборки
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Локальные окружения Python
+.venv/
+venv/
+env/
+
+# JupyterLab
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Переменные окружения и секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Локальные переопределения Docker Compose
+docker-compose.override.yml
+docker-compose.*.local.yml
+
+# Локальные данные MongoDB и журналы
+mongo-data/
+mongodb-data/
+data/db/
+*.log
+
+# Временные файлы генерации и визуальной проверки документов
+.docs_work/
+
+# IDE и операционные системы
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Временные файлы
+*.tmp
+*.temp
+*.swp
+*~
+

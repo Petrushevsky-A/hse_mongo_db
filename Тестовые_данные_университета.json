@@ -1,0 +1,2029 @@
+{
+  "format": "MongoDB Extended JSON v2 (canonical)",
+  "description": "Демонстрационные данные университета. Только для локального показа.",
+  "database": "university_demo",
+  "collections": {
+    "faculties": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000001"
+        },
+        "code": "FIT",
+        "name": "Факультет информационных технологий",
+        "isActive": true
+      }
+    ],
+    "study_programs": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000002"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "code": "09.03.01",
+        "name": "Информатика и вычислительная техника",
+        "level": "BACHELOR",
+        "educationForm": "FULL_TIME",
+        "durationYears": {
+          "$numberInt": "4"
+        },
+        "version": "2026",
+        "curriculum": [
+          {
+            "_id": {
+              "$oid": "000000000000000000000021"
+            },
+            "disciplineId": {
+              "$oid": "000000000000000000000003"
+            },
+            "semester": {
+              "$numberInt": "5"
+            },
+            "hours": {
+              "$numberInt": "144"
+            },
+            "credits": {
+              "$numberInt": "4"
+            },
+            "isRequired": true,
+            "controlForm": "EXAM"
+          },
+          {
+            "_id": {
+              "$oid": "000000000000000000000022"
+            },
+            "disciplineId": {
+              "$oid": "000000000000000000000004"
+            },
+            "semester": {
+              "$numberInt": "5"
+            },
+            "hours": {
+              "$numberInt": "108"
+            },
+            "credits": {
+              "$numberInt": "3"
+            },
+            "isRequired": true,
+            "controlForm": "EXAM"
+          }
+        ],
+        "isActive": true
+      }
+    ],
+    "groups": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000005"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "name": "ИВТ-301",
+        "admissionYear": {
+          "$numberInt": "2024"
+        },
+        "status": "ACTIVE"
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000006"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "name": "ИВТ-302",
+        "admissionYear": {
+          "$numberInt": "2024"
+        },
+        "status": "ACTIVE"
+      }
+    ],
+    "students": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000064"
+        },
+        "studentNumber": "ST-2024-0001",
+        "fullName": {
+          "lastName": "Петров",
+          "firstName": "Иван"
+        },
+        "email": "student1@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000005"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000012c"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000065"
+        },
+        "studentNumber": "ST-2024-0002",
+        "fullName": {
+          "lastName": "Иванова",
+          "firstName": "Мария"
+        },
+        "email": "student2@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000005"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000012d"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000066"
+        },
+        "studentNumber": "ST-2024-0003",
+        "fullName": {
+          "lastName": "Соколов",
+          "firstName": "Алексей"
+        },
+        "email": "student3@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000005"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000012e"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000067"
+        },
+        "studentNumber": "ST-2024-0004",
+        "fullName": {
+          "lastName": "Орлова",
+          "firstName": "Елена"
+        },
+        "email": "student4@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000006"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000012f"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000068"
+        },
+        "studentNumber": "ST-2024-0005",
+        "fullName": {
+          "lastName": "Волков",
+          "firstName": "Дмитрий"
+        },
+        "email": "student5@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000006"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "000000000000000000000130"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000069"
+        },
+        "studentNumber": "ST-2024-0006",
+        "fullName": {
+          "lastName": "Морозова",
+          "firstName": "Софья"
+        },
+        "email": "student6@example.edu",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "currentGroupId": {
+          "$oid": "000000000000000000000006"
+        },
+        "admissionDate": {
+          "$date": {
+            "$numberLong": "1725148800000"
+          }
+        },
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "000000000000000000000131"
+        }
+      }
+    ],
+    "teachers": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000009"
+        },
+        "employeeNumber": "T-1001",
+        "fullName": {
+          "lastName": "Смирнова",
+          "firstName": "Анна",
+          "middleName": "Игоревна"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "department": "Программная инженерия",
+        "position": "Доцент",
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000000e"
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000000a"
+        },
+        "employeeNumber": "T-1002",
+        "fullName": {
+          "lastName": "Кузнецов",
+          "firstName": "Олег"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "department": "Программная инженерия",
+        "position": "Ассистент",
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "userId": {
+          "$oid": "00000000000000000000000f"
+        }
+      }
+    ],
+    "disciplines": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000003"
+        },
+        "code": "DB-101",
+        "name": "Базы данных",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "department": "Программная инженерия",
+        "isActive": true
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000004"
+        },
+        "code": "ALG-201",
+        "name": "Алгоритмы и структуры данных",
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "department": "Программная инженерия",
+        "isActive": true
+      }
+    ],
+    "academic_periods": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000007"
+        },
+        "name": "Осенний семестр 2026/2027",
+        "academicYear": "2026/2027",
+        "semester": {
+          "$numberInt": "1"
+        },
+        "startsAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "endsAt": {
+          "$date": {
+            "$numberLong": "1801353600000"
+          }
+        },
+        "status": "ACTIVE"
+      }
+    ],
+    "course_offerings": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000008"
+        },
+        "code": "DB-101-2026-1-IVT3",
+        "disciplineId": {
+          "$oid": "000000000000000000000003"
+        },
+        "academicPeriodId": {
+          "$oid": "000000000000000000000007"
+        },
+        "programId": {
+          "$oid": "000000000000000000000002"
+        },
+        "curriculumItemId": {
+          "$oid": "000000000000000000000021"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "groupIds": [
+          {
+            "$oid": "000000000000000000000005"
+          },
+          {
+            "$oid": "000000000000000000000006"
+          }
+        ],
+        "controlForm": "EXAM",
+        "teachers": [
+          {
+            "teacherId": {
+              "$oid": "000000000000000000000009"
+            },
+            "assignmentType": "LECTURE",
+            "canGrade": true,
+            "assignedAt": {
+              "$date": {
+                "$numberLong": "1797202579000"
+              }
+            }
+          }
+        ],
+        "status": "ACTIVE",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "enrollments": [
+      {
+        "_id": {
+          "$oid": "0000000000000000000000c8"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000064"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "95"
+          },
+          "gradeCode": "PASS",
+          "passed": true,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000000c9"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000065"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "82"
+          },
+          "gradeCode": "PASS",
+          "passed": true,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000000ca"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000066"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "68"
+          },
+          "gradeCode": "PASS",
+          "passed": true,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000000cb"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "45"
+          },
+          "gradeCode": "FAIL",
+          "passed": false,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000000cc"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000068"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "35"
+          },
+          "gradeCode": "FAIL",
+          "passed": false,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000000cd"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000069"
+        },
+        "facultyId": {
+          "$oid": "000000000000000000000001"
+        },
+        "enrolledAt": {
+          "$date": {
+            "$numberLong": "1788220800000"
+          }
+        },
+        "status": "COMPLETED",
+        "finalResult": {
+          "score": {
+            "$numberDecimal": "30"
+          },
+          "gradeCode": "FAIL",
+          "passed": false,
+          "gradedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          },
+          "gradedBy": {
+            "$oid": "000000000000000000000009"
+          },
+          "lockedAt": {
+            "$date": {
+              "$numberLong": "1797202579000"
+            }
+          }
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "assessments": [
+      {
+        "_id": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "title": "Лабораторная работа № 1",
+        "type": "LAB",
+        "scheduledAt": {
+          "$date": {
+            "$numberLong": "1792018579000"
+          }
+        },
+        "maxScore": {
+          "$numberDecimal": "20"
+        },
+        "passingScore": {
+          "$numberDecimal": "12"
+        },
+        "weight": {
+          "$numberDecimal": "0.2"
+        },
+        "isRequired": true,
+        "status": "COMPLETED",
+        "createdBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "title": "Контрольная работа",
+        "type": "TEST",
+        "scheduledAt": {
+          "$date": {
+            "$numberLong": "1794178579000"
+          }
+        },
+        "maxScore": {
+          "$numberDecimal": "30"
+        },
+        "passingScore": {
+          "$numberDecimal": "18"
+        },
+        "weight": {
+          "$numberDecimal": "0.3"
+        },
+        "isRequired": true,
+        "status": "COMPLETED",
+        "createdBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000020"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "title": "Экзамен",
+        "type": "EXAM",
+        "scheduledAt": {
+          "$date": {
+            "$numberLong": "1796943379000"
+          }
+        },
+        "maxScore": {
+          "$numberDecimal": "50"
+        },
+        "passingScore": {
+          "$numberDecimal": "30"
+        },
+        "weight": {
+          "$numberDecimal": "0.5"
+        },
+        "isRequired": true,
+        "status": "OPEN",
+        "createdBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "grades": [
+      {
+        "_id": {
+          "$oid": "0000000000000000000003e8"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000064"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "19"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003e9"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000065"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "18"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003ea"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000066"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "16"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003eb"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "12"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003ec"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000068"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "10"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003ed"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001e"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000069"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "9"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003ee"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000064"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "28"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003ef"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000065"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "25"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f0"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000066"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "21"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f1"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "15"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f2"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000068"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "12"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f3"
+        },
+        "assessmentId": {
+          "$oid": "00000000000000000000001f"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000069"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "10"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f4"
+        },
+        "assessmentId": {
+          "$oid": "000000000000000000000020"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000064"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "48"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f5"
+        },
+        "assessmentId": {
+          "$oid": "000000000000000000000020"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000065"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "39"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f6"
+        },
+        "assessmentId": {
+          "$oid": "000000000000000000000020"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000066"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "31"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "0000000000000000000003f7"
+        },
+        "assessmentId": {
+          "$oid": "000000000000000000000020"
+        },
+        "offeringId": {
+          "$oid": "000000000000000000000008"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "attemptNo": {
+          "$numberInt": "1"
+        },
+        "score": {
+          "$numberDecimal": "20"
+        },
+        "resultStatus": "GRADED",
+        "gradedBy": {
+          "$oid": "000000000000000000000009"
+        },
+        "gradedAt": {
+          "$date": {
+            "$numberLong": "1797029779000"
+          }
+        },
+        "isCurrent": true,
+        "revision": {
+          "$numberInt": "1"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "retakes": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000028"
+        },
+        "assessmentId": {
+          "$oid": "000000000000000000000020"
+        },
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "attemptNo": {
+          "$numberInt": "2"
+        },
+        "reason": "FAIL",
+        "scheduledAt": {
+          "$date": {
+            "$numberLong": "1797807379000"
+          }
+        },
+        "location": "Аудитория 214",
+        "examiners": [
+          {
+            "teacherId": {
+              "$oid": "000000000000000000000009"
+            },
+            "role": "EXAMINER"
+          }
+        ],
+        "status": "SCHEDULED",
+        "appointedBy": {
+          "$oid": "00000000000000000000000b"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "users": [
+      {
+        "_id": {
+          "$oid": "00000000000000000000000b"
+        },
+        "login": "dean.fit",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$VxRdMjbsb64EBqVF45JycA$fZ6/5CO6UrM7TFhV79GLFpnFhvVvcSwUoXoicQ3qahg",
+        "roles": [
+          "DEAN"
+        ],
+        "scope": {
+          "facultyIds": [
+            {
+              "$oid": "000000000000000000000001"
+            }
+          ]
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000000c"
+        },
+        "login": "admin.system",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$mm9wlWuDep761+php/8kmw$U8/iFwmdtv6IZImicO/Cn17oSdymujigR58wmz+DO0k",
+        "roles": [
+          "ADMIN"
+        ],
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000000d"
+        },
+        "login": "auditor.fit",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$1veAlMvw5bZRXsG5VL4LDA$LQ4as3/gMH1LVpoXaV5bcFhNGn5nHHdf23S05bDU62g",
+        "roles": [
+          "AUDITOR"
+        ],
+        "scope": {
+          "facultyIds": [
+            {
+              "$oid": "000000000000000000000001"
+            }
+          ]
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000000e"
+        },
+        "login": "teacher.assigned",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$e27BgFC5jkMKz8skC0WjRw$7Cw4DB3PyQ0U4dTASX1EB24m7XHVTNPJTQXlACDFiBY",
+        "roles": [
+          "TEACHER"
+        ],
+        "teacherId": {
+          "$oid": "000000000000000000000009"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000000f"
+        },
+        "login": "teacher.unassigned",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$kmJcnT8DcUUOhYg3Q65pvQ$PXW4J3jyUUlGW2hvpZwsKCgNQJsu+AC3HKrbBhZIoVk",
+        "roles": [
+          "TEACHER"
+        ],
+        "teacherId": {
+          "$oid": "00000000000000000000000a"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000012c"
+        },
+        "login": "student1",
+        "email": "student1@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$j+4JckODjABhUMJ1m1nADg$ckxqVueyIH9bxj1yTvnA9DVu2ZBS1LLn7MBrlgKn5jM",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000064"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000012d"
+        },
+        "login": "student2",
+        "email": "student2@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$Ny6XmYD28RgoP/WU32/4eQ$edduXK9IaaqYsqk8GA6tx68GGaNnVMzPPYlsHGeboZI",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000065"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000012e"
+        },
+        "login": "student3",
+        "email": "student3@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$p8hptTTp7BDNXXy7y+i4hw$JqK6Cf7CokzOsr6qQt97USZatitjaPE+C7aEXElIym4",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000066"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "00000000000000000000012f"
+        },
+        "login": "student4",
+        "email": "student4@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$nmEdotWYhLqSstQho7P1ig$EFtbGa8T6lhN8RYplVuepqJb8dEckhrhQU19P/JQh4w",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000067"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000130"
+        },
+        "login": "student5",
+        "email": "student5@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$0lfuluTk1YvbPpIsFZd0UQ$5peVfmh06yVZUMt0eJ8P3gEu80XWNsi4gA2hEu/Jdp8",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000068"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      },
+      {
+        "_id": {
+          "$oid": "000000000000000000000131"
+        },
+        "login": "student6",
+        "email": "student6@example.edu",
+        "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$pxklmcA7XSy1as/UpLSyWA$g2TEkSZkxSrVwjey/G3BfLvT0vok6UOE9Vg0Jg5r+Z0",
+        "roles": [
+          "STUDENT"
+        ],
+        "studentId": {
+          "$oid": "000000000000000000000069"
+        },
+        "scope": {
+          "facultyIds": []
+        },
+        "isActive": true,
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        },
+        "updatedAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "grade_change_requests": [
+      {
+        "_id": {
+          "$oid": "000000000000000000000029"
+        },
+        "gradeId": {
+          "$oid": "0000000000000000000003ef"
+        },
+        "requestedBy": {
+          "$oid": "00000000000000000000000e"
+        },
+        "baseRevision": {
+          "$numberInt": "1"
+        },
+        "proposedChanges": {
+          "score": {
+            "$numberDecimal": "26"
+          },
+          "comment": "Исправление технической ошибки"
+        },
+        "reason": "При переносе результата был указан неверный балл",
+        "status": "PENDING",
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ],
+    "audit_logs": [
+      {
+        "_id": {
+          "$oid": "0000000000000000000007d0"
+        },
+        "actorUserId": {
+          "$oid": "00000000000000000000000e"
+        },
+        "action": "GRADE_CHANGE_REQUESTED",
+        "entityType": "grade",
+        "entityId": {
+          "$oid": "0000000000000000000003ef"
+        },
+        "after": {
+          "status": "PENDING",
+          "proposedScore": "26"
+        },
+        "requestId": {
+          "$oid": "000000000000000000000029"
+        },
+        "createdAt": {
+          "$date": {
+            "$numberLong": "1797202579000"
+          }
+        }
+      }
+    ]
+  }
+}
